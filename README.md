@@ -10,7 +10,7 @@ O programa utiliza instruções `ACCEPT` para receber dados do usuário de forma
 
 Abaixo está o registro do erro que ocorreu no TSO:
 
-![Erro de ACCEPT no TSO](https://github.com/user-attachments/assets/614f02e0-180f-4af9-9531-190be03fc9bf)
+![Erro de ACCEPT no TSO]((https://github.com/user-attachments/assets/e2f2cbd6-16fb-4b52-a255-70279b743e5f))
 
 ---
 
